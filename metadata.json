@@ -1,0 +1,6 @@
+{
+  "name": "Rivera Travel",
+  "description": "Turismo consciente y auténtico en Colombia. Explora paquetes ecológicos locales y apoya el comercio justo con artesanías y café de origen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
